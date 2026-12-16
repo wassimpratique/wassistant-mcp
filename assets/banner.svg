@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Wassistant MCP</title>
+  <desc id="desc">The project name in front of a lighthouse at night.</desc>
+  <defs>
+    <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#f3c969" stop-opacity=".75"/><stop offset="1" stop-color="#f3c969" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="#12243f"/>
+    <path d="M1014 100 800 18v130z" fill="url(#beam)"/>
+    <g fill="#f5ead2"><circle cx="905" cy="40" r="3"/><circle cx="1130" cy="58" r="3"/><circle cx="960" cy="196" r="2.5"/><circle cx="1155" cy="168" r="2.5"/><circle cx="840" cy="236" r="2.5"/></g>
+    <path d="M880 340c40-44 84-58 150-58s120 20 170 58z" fill="#0a1628"/>
+    <path d="M1008 130h52l14 158h-80z" fill="#f5ead2"/>
+    <path d="M1004.500 170h59l3.500 40h-66zM997.500 250h73l3.500 38h-80z" fill="#c8372d"/>
+    <path d="M998 120h72v12h-72z" fill="#c8372d"/><path d="M1012 82h44v38h-44z" fill="#f3c969"/><path d="M1004 82c4-22 16-32 30-34 14 2 26 12 30 34z" fill="#c8372d"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="172" font-size="98" font-weight="700" letter-spacing="-2" fill="#fffaf0">Wassistant MCP</text>
+      <text x="68" y="240" font-size="42" fill="#d5dfec">Your own ChatGPT, inside Claude Code</text>
+    </g>
+  </g>
+</svg>

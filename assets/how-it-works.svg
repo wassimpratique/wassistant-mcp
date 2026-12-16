@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">How it works</title>
+  <desc id="desc">You write to Claude Code. Claude Code uses this repository to run Codex. Codex talks to ChatGPT. The answer comes back the same way.</desc>
+  <rect width="1200" height="250" rx="24" fill="#12243f"/>
+  <g fill="none" stroke="#f3c969" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M196 88h56M240 76l12 12-12 12M252 120h-56M208 108l-12 12 12 12"/>
+    <path d="M546 88h88M622 76l12 12-12 12M634 120h-88M558 108l-12 12 12 12"/>
+    <path d="M852 88h56M896 76l12 12-12 12M908 120h-56M864 108l-12 12 12 12"/>
+  </g>
+  <g fill="#f5ead2"><rect x="40" y="54" width="140" height="100" rx="16"/><rect x="268" y="54" width="262" height="100" rx="16"/><rect x="650" y="54" width="186" height="100" rx="16"/><rect x="924" y="54" width="236" height="100" rx="16"/></g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g font-size="37" font-weight="700" fill="#12243f"><text x="110" y="118">You</text><text x="399" y="118">Claude Code</text><text x="743" y="118">Codex</text><text x="1042" y="118">ChatGPT</text></g>
+    <path d="M590 146v34" stroke="#f3c969" stroke-width="4"/><text x="590" y="216" font-size="36" fill="#fffaf0">this repository</text>
+  </g>
+</svg>

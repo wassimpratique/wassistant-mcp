@@ -1,0 +1,14 @@
+#!/bin/sh
+# Refuses a commit that contains a ChatGPT/Codex login file or something that looks like a token.
+stop() { echo "BLOCKED: $1 Remove it from the commit (git rm --cached <file>). Do not bypass this check." >&2; exit 1; }
+
+if git diff --cached --name-only --diff-filter=d | grep -Eiq '(^|[/"])(auth\.json"?$|\.codex/)'; then
+  stop "this commit contains a Codex login file (auth.json or .codex/)."
+fi
+if git diff --cached -U0 --no-color --no-ext-diff | grep -E '^\+' | grep -Eq \
+  -e '"?(refresh|access|id)_token"?[[:space:]]*[:=][[:space:]]*"?[A-Za-z0-9._-]{20,}' \
+  -e 'eyJ[A-Za-z0-9_-]{20,}\.eyJ' \
+  -e 'sk-[A-Za-z0-9_-]{20,}'; then
+  stop "this commit contains something that looks like a login token or API key."
+fi
+exit 0

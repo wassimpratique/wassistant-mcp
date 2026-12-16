@@ -1,0 +1,7 @@
+# Codex / ChatGPT login: never in the repository
+auth.json
+.codex/
+.env
+.env.*
+node_modules/
+.DS_Store
